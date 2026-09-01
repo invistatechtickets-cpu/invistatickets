@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invista Tickets | Venda de Ingressos e Controle de Acesso</title>
+<meta name="description" content="Venda ingressos, acompanhe suas vendas e controle o acesso do seu evento com a Invista Tickets. Tecnologia e suporte para produtores de festas e shows.">
+<meta name="theme-color" content="#09090b">
+<style>
+:root{--bg:#09090b;--panel:#111116;--panel2:#17171e;--text:#f8f8fa;--muted:#a6a6b1;--accent:#7c5cff;--accent2:#20d4ff;--line:#282831;--radius:24px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 75% 0%,#25185c 0,transparent 32%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.5}
+a{text-decoration:none;color:inherit}.container{width:min(1160px,92%);margin:auto}.nav{position:sticky;top:0;z-index:20;background:rgba(9,9,11,.78);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07)}.navin{height:76px;display:flex;align-items:center;justify-content:space-between}.logo{font-weight:900;letter-spacing:-1px;font-size:20px}.logo span{color:var(--accent2)}.links{display:flex;gap:28px;color:#cfcfd7;font-size:14px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border-radius:13px;font-weight:800;font-size:14px;transition:.2s;border:1px solid transparent;cursor:pointer}.btn:hover{transform:translateY(-2px)}.primary{background:linear-gradient(135deg,var(--accent),#5b9cff);box-shadow:0 12px 35px rgba(124,92,255,.25)}.ghost{border-color:#363640;background:#15151b}.hero{padding:92px 0 70px}.grid{display:grid;grid-template-columns:1.02fr .98fr;gap:65px;align-items:center}.eyebrow{display:inline-flex;padding:7px 11px;border:1px solid #3a335d;background:#151226;border-radius:99px;color:#c9c0ff;font-size:12px;font-weight:800;margin-bottom:18px}.hero h1{font-size:clamp(44px,6vw,74px);line-height:.98;letter-spacing:-4px;margin:0 0 22px}.gradient{background:linear-gradient(100deg,#fff,#b7a8ff 55%,#5de3ff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{font-size:18px;color:var(--muted);max-width:610px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.mini{display:flex;gap:18px;flex-wrap:wrap;color:#bdbdc7;font-size:13px;margin-top:20px}.dash{background:linear-gradient(145deg,#171720,#0d0d11);border:1px solid #343441;border-radius:26px;padding:18px;box-shadow:0 30px 80px rgba(0,0,0,.45);transform:perspective(1000px) rotateY(-4deg)}.dashbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.dot{width:9px;height:9px;background:#39e58c;border-radius:50%;display:inline-block;margin-right:7px}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.stat{background:#111117;border:1px solid #282832;padding:16px;border-radius:17px}.stat small{color:#888895}.stat strong{display:block;font-size:24px;margin-top:5px}.chart{height:150px;margin-top:12px;border-radius:18px;background:linear-gradient(180deg,rgba(124,92,255,.15),transparent),repeating-linear-gradient(to bottom,#24242d 0 1px,transparent 1px 37px);position:relative;overflow:hidden}.chart:after{content:"";position:absolute;inset:35px -10px 25px;background:linear-gradient(145deg,transparent 0 12%,#7c5cff 13% 14%,transparent 15% 27%,#5de3ff 28% 29%,transparent 30% 42%,#7c5cff 43% 44%,transparent 45% 58%,#5de3ff 59% 60%,transparent 61%);opacity:.9}.section{padding:92px 0}.section.alt{background:#0d0d12}.section h2{font-size:clamp(32px,4vw,50px);line-height:1.02;letter-spacing:-2px;margin:0 0 16px}.lead{color:var(--muted);max-width:720px;font-size:17px}.center{text-align:center}.center .lead{margin:0 auto}.cards6{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:42px}.feature{background:linear-gradient(145deg,#15151d,#101015);border:1px solid var(--line);border-radius:20px;padding:25px;min-height:190px}.icon{font-size:25px}.feature h3{margin:16px 0 8px}.feature p{color:var(--muted);font-size:14px}.pain{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:35px}.pain div{padding:20px;border:1px solid #302b45;background:#12111a;border-radius:18px;color:#d4d0e3;font-size:14px}.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}.pillar{padding:30px;border-radius:24px;background:linear-gradient(145deg,#191522,#111116);border:1px solid #342c4e}.pillar b{font-size:13px;color:#b8aaff}.pillar h3{font-size:28px;margin:10px 0}.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}.step{position:relative;padding:25px;background:#121218;border:1px solid var(--line);border-radius:20px}.num{font-size:12px;color:#8f80ff;font-weight:900}.compare{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}.compare>div{padding:30px;border-radius:24px;border:1px solid var(--line);background:#111117}.compare h3{margin-top:0}.compare ul{padding:0;list-style:none;line-height:2.1;color:#c7c7d0}.bad li:before{content:"× ";color:#ff7188;font-weight:900}.good li:before{content:"✓ ";color:#48e3a0;font-weight:900}.formwrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}.form{background:#111117;border:1px solid #2b2b35;border-radius:26px;padding:28px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:12px;color:#b7b7c2;font-weight:700}.field input,.field select{width:100%;background:#0b0b0f;border:1px solid #30303a;color:#fff;padding:13px;border-radius:11px;outline:none}.field input:focus,.field select:focus{border-color:#7860ef}.form button{width:100%;margin-top:15px}.success{display:none;margin-top:12px;padding:12px;border-radius:12px;background:#10251c;color:#76e6ad;font-size:13px}.faq{max-width:850px;margin:38px auto 0}.faq details{border-bottom:1px solid var(--line);padding:20px 0}.faq summary{cursor:pointer;font-weight:800}.faq p{color:var(--muted);margin-bottom:0}.final{padding:105px 0;text-align:center;background:radial-gradient(circle at center,#241a55 0,transparent 45%),#0d0d12}.footer{border-top:1px solid var(--line);padding:32px 0;color:#92929d;font-size:13px}.footerin{display:flex;justify-content:space-between;gap:20px}.float{position:fixed;right:20px;bottom:20px;z-index:30;background:#20c875;color:#06130c;padding:13px 17px;border-radius:999px;font-weight:900;box-shadow:0 15px 35px rgba(0,0,0,.35)}
+@media(max-width:850px){.links{display:none}.grid,.formwrap{grid-template-columns:1fr}.hero{padding-top:62px}.dash{transform:none}.cards6{grid-template-columns:1fr 1fr}.pain{grid-template-columns:1fr 1fr}.pillars,.flow,.compare{grid-template-columns:1fr}.hero h1{letter-spacing:-2.5px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.footerin{flex-direction:column}.section{padding:70px 0}}
+@media(max-width:520px){.cards6{grid-template-columns:1fr}.actions .btn{width:100%}.hero h1{font-size:45px}.float{right:12px;bottom:12px}.container{width:min(94%,1160px)}}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="container navin">
+<a class="logo" href="#">INVISTA <span>TICKETS</span></a>
+<div class="links"><a href="#solucoes">Soluções</a><a href="#como">Como funciona</a><a href="#produtores">Para produtores</a><a href="#faq">FAQ</a></div>
+<a class="btn primary" href="#contato">QUERO VENDER MEU EVENTO</a>
+</div></nav>
+
+<header class="hero"><div class="container grid">
+<div>
+<div class="eyebrow">🎟️ TECNOLOGIA PARA PRODUTORES</div>
+<h1>Seu evento.<br><span class="gradient">Suas vendas. Seu controle.</span></h1>
+<p>Venda seus ingressos, acompanhe suas vendas e controle o acesso do seu evento em uma solução feita para produtores que precisam de praticidade e resultado.</p>
+<div class="actions"><a class="btn primary" href="#contato">QUERO VENDER MEU EVENTO</a><a class="btn ghost" href="#solucoes">CONHECER A SOLUÇÃO</a></div>
+<div class="mini"><span>✓ Venda de ingressos</span><span>✓ QR Code</span><span>✓ Check-in</span><span>✓ Suporte</span></div>
+</div>
+<div class="dash" aria-label="Mockup de dashboard da Invista Tickets">
+<div class="dashbar"><b>Dashboard do evento</b><span><i class="dot"></i>Online</span></div>
+<div class="cards"><div class="stat"><small>Ingressos vendidos</small><strong>1.284</strong></div><div class="stat"><small>Receita</small><strong>R$ 48.960</strong></div><div class="stat"><small>Check-ins</small><strong>846</strong></div><div class="stat"><small>Ocupação</small><strong>72%</strong></div></div>
+<div class="chart"></div>
+</div>
+</div></header>
+
+<section class="section alt"><div class="container center"><h2>Produzir um evento já é difícil.<br>A tecnologia não precisa ser.</h2><p class="lead">Divulgação, atrações, fornecedores, estrutura, equipe, vendas e o dia do evento. Sua plataforma precisa facilitar a operação — não criar mais uma preocupação.</p>
+<div class="pain"><div>“Como estão minhas vendas?”</div><div>“Quantas pessoas já entraram?”</div><div>“Esse ingresso é válido?”</div><div>“Minha equipe controla o acesso?”</div><div>“E se eu precisar de suporte?”</div></div></div></section>
+
+<section class="section" id="solucoes"><div class="container"><h2>Do ingresso ao check-in.<br>tudo sob controle.</h2><p class="lead">Uma operação mais organizada para quem está na linha de frente do evento.</p>
+<div class="cards6">
+<div class="feature"><div class="icon">🎟️</div><h3>Venda de ingressos</h3><p>Disponibilize seus ingressos online e acompanhe o desempenho das vendas.</p></div>
+<div class="feature"><div class="icon">📊</div><h3>Acompanhe suas vendas</h3><p>Tenha uma visão mais clara do desempenho do seu evento.</p></div>
+<div class="feature"><div class="icon">📱</div><h3>QR Code</h3><p>Ingressos digitais com QR Code para facilitar a validação.</p></div>
+<div class="feature"><div class="icon">🚪</div><h3>Controle de acesso</h3><p>Organize a entrada do público e acompanhe os check-ins.</p></div>
+<div class="feature"><div class="icon">⚡</div><h3>Operação</h3><p>Centralize informações importantes para uma operação mais simples.</p></div>
+<div class="feature"><div class="icon">🤝</div><h3>Suporte</h3><p>Conte com uma equipe preparada para ajudar na sua jornada.</p></div>
+</div></div></section>
+
+<section class="section alt"><div class="container center"><h2>Não é só sobre vender ingressos.<br><span class="gradient">É sobre ter controle.</span></h2><p class="lead">A tecnologia acompanha o produtor desde a venda até a entrada do público.</p>
+<div class="pillars"><div class="pillar"><b>01</b><h3>VENDER</h3><p>Transforme sua divulgação em ingressos vendidos.</p></div><div class="pillar"><b>02</b><h3>CONTROLAR</h3><p>Tenha visão sobre suas vendas e acessos.</p></div><div class="pillar"><b>03</b><h3>ENTREGAR</h3><p>Uma operação mais organizada no dia do evento.</p></div></div></div></section>
+
+<section class="section" id="como"><div class="container center"><h2>Seu evento em 4 passos.</h2><p class="lead">Simples para começar. Prático para operar.</p>
+<div class="flow"><div class="step"><div class="num">01 — CADASTRE</div><h3>Cadastre</h3><p>Configure seu evento e suas opções de ingresso.</p></div><div class="step"><div class="num">02 — DIVULGUE</div><h3>Divulgue</h3><p>Leve seu público para os canais de venda.</p></div><div class="step"><div class="num">03 — VENDA</div><h3>Venda</h3><p>Acompanhe seus ingressos e o desempenho das vendas.</p></div><div class="step"><div class="num">04 — CONTROLE</div><h3>Controle</h3><p>Use QR Code e check-in para organizar o acesso.</p></div></div></div></section>
+
+<section class="section alt" id="produtores"><div class="container grid"><div><h2>Feito para produtores.<br><span class="gradient">Não para planilhas.</span></h2><p class="lead">Você não precisa ser especialista em tecnologia para organizar seu evento. A Invista Tickets foi pensada para deixar a operação mais simples, para que você possa focar no que realmente importa: entregar uma experiência incrível.</p><a class="btn primary" href="#contato">QUERO CONHECER</a></div>
+<div class="feature"><div class="icon">🎤</div><h3>Para quem faz acontecer</h3><p>Shows, festas sertanejas, pagodes, eletrônicas, universitárias e eventos temáticos de pequeno e médio porte.</p><div class="mini"><span>✓ 300 a 5.000 pessoas</span><span>✓ Operação simples</span><span>✓ Tecnologia</span></div></div></div></section>
+
+<section class="section"><div class="container"><h2>Antes e depois da Invista Tickets.</h2><div class="compare"><div class="bad"><h3>Sem uma gestão centralizada</h3><ul><li>Planilhas espalhadas</li><li>Informações desencontradas</li><li>Controle manual</li><li>Dificuldade para acompanhar vendas</li><li>Mais preocupação no evento</li></ul></div><div class="good"><h3>Com a Invista Tickets</h3><ul><li>Venda organizada</li><li>Dados centralizados</li><li>QR Code</li><li>Check-in</li><li>Mais visão da operação</li></ul></div></div></div></section>
+
+<section class="section alt"><div class="container formwrap" id="contato"><div><div class="eyebrow">FALE SOBRE SEU EVENTO</div><h2>Seu próximo evento pode ser mais simples.</h2><p class="lead">Conte o que você está planejando e descubra como a Invista Tickets pode ajudar na venda dos ingressos e no controle da operação.</p><div class="mini"><span>✓ Atendimento humano</span><span>✓ Tecnologia para eventos</span><span>✓ Foco no produtor</span></div></div>
+<form class="form" id="leadForm"><div class="formgrid">
+<div class="field"><label>Nome</label><input required name="nome" placeholder="Seu nome"></div>
+<div class="field"><label>WhatsApp</label><input required name="whatsapp" placeholder="(00) 00000-0000"></div>
+<div class="field"><label>Instagram</label><input name="instagram" placeholder="@seuinstagram"></div>
+<div class="field"><label>Nome do evento</label><input required name="evento" placeholder="Nome do evento"></div>
+<div class="field"><label>Data do evento</label><input name="data" type="date"></div>
+<div class="field"><label>Cidade</label><input required name="cidade" placeholder="Ribeirão Preto - SP"></div>
+<div class="field full"><label>Público estimado</label><select name="publico"><option>Até 300 pessoas</option><option>301 a 1.000 pessoas</option><option>1.001 a 3.000 pessoas</option><option>3.001 a 5.000 pessoas</option><option>Mais de 5.000 pessoas</option></select></div>
+</div><button class="btn primary" type="submit">QUERO RECEBER CONTATO</button><div class="success" id="success">Recebemos seus dados! Agora é só configurar seu WhatsApp no código para encaminhar os leads.</div></form></div></section>
+
+<section class="section" id="faq"><div class="container"><div class="center"><h2>Perguntas frequentes.</h2></div><div class="faq">
+<details><summary>Como funciona a Invista Tickets?</summary><p>A Invista Tickets reúne recursos para venda de ingressos, QR Code, check-in, controle de acesso e acompanhamento da operação.</p></details>
+<details><summary>Posso vender ingressos online?</summary><p>Sim. A proposta é facilitar a venda online e o acompanhamento das vendas do evento.</p></details>
+<details><summary>Como funciona o QR Code?</summary><p>O ingresso digital pode utilizar QR Code para facilitar a validação na entrada.</p></details>
+<details><summary>A plataforma serve para eventos pequenos?</summary><p>Sim. A comunicação inicial é focada em produtores independentes de festas e shows de pequeno e médio porte.</p></details>
+<details><summary>Vocês oferecem suporte?</summary><p>A Invista Tickets trabalha com suporte ao produtor. Entre em contato para entender a estrutura disponível para o seu evento.</p></details>
+<details><summary>Como faço para contratar?</summary><p>Preencha o formulário ou fale com a equipe pelo WhatsApp para apresentar seu evento e receber orientação.</p></details>
+</div></div></section>
+
+<section class="final"><div class="container"><h2>Você produz o evento.<br><span class="gradient">A Invista Tickets cuida da tecnologia.</span></h2><p class="lead" style="margin:18px auto 0">Venda, acompanhe e controle seu próximo evento com mais praticidade.</p><div class="actions" style="justify-content:center"><a class="btn primary" href="#contato">QUERO VENDER MEU EVENTO</a></div></div></section>
+
+<footer class="footer"><div class="container footerin"><div><b style="color:#fff">INVISTA TICKETS</b><br>Vendas, tecnologia e controle de acesso.</div><div>© <span id="year"></span> Invista Tickets · Termos de Uso · Política de Privacidade</div></div></footer>
+<a class="float" id="whatsapp" href="#" aria-label="Falar com a Invista Tickets pelo WhatsApp">WhatsApp ↗</a>
+<script>
+const WHATSAPP_NUMBER="5516993038193"; // TROQUE pelo número real, somente números com DDI.
+const msg="Olá! Quero saber como a Invista Tickets pode ajudar no meu próximo evento.";
+document.getElementById("whatsapp").href=`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("leadForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ const d=new FormData(this);
+ const text=`Olá! Quero organizar meu evento com a Invista Tickets.%0A%0ANome: ${d.get("nome")}%0AWhatsApp: ${d.get("whatsapp")}%0AInstagram: ${d.get("instagram")||"-"}%0AEvento: ${d.get("evento")}%0AData: ${d.get("data")||"-"}%0ACidade: ${d.get("cidade")}%0APúblico: ${d.get("publico")}`;
+ const real=WHATSAPP_NUMBER!=="5516999999999";
+ if(real) window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`,"_blank");
+ document.getElementById("success").style.display="block";
+ this.reset();
+});
+</script>
+</body>
+</html>
